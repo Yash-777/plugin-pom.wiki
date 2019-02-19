@@ -111,3 +111,12 @@ The created `pom.xml` file for our plugin provides a good starting point for dev
 Upgrading the java level to 8 should be pretty safe these days. Further Jenkins `2.7.3` is really outdated. To check out which versions are available you may browse the [`jenkins artifactory server`](https://repo.jenkins-ci.org/webapp/#/artifacts/browse/tree/General/releases/org/jenkins-ci/main/jenkins-war). Open the jenkins-war node and search for a version you would like to use.
 
 > I further adapt the **`.project`** file and remove the groovy Nature as this would trigger install requests for groovy support in eclipse. As we are going to write java code, we do not need groovy.
+
+Plugin WorkSpace Layout
+
+```
+SimplePlugin/
+src/main/java      « Java source files of the plugin.
+src/main/resources « Jelly/Groovy views of the plugin. See this document for more about it.
+src/main/webapp    « Static resources of the plugin, such as images and HTML files.
+```
