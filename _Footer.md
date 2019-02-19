@@ -1,0 +1,1 @@
+<img class="logo-picture" alt="Artifactory" ng-src="https://jenkins.io/sites/default/files/jenkins_logo.png" src="https://jenkins.io/sites/default/files/jenkins_logo.png" height="35px"> [**artifactory server**](https://repo.jenkins-ci.org/webapp/#/artifacts/browse/tree/General/releases/org/jenkins-ci/main/jenkins-war)
